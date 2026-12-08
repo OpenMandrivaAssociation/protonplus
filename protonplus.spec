@@ -1,5 +1,5 @@
 Name:           protonplus
-Version:        0.6.9
+Version:        0.6.10
 Release:        1
 Summary:        Simple and powerful manager for Wine, Proton, DXVK and VKD3D
 Group:        	Tools
